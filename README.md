@@ -36,6 +36,13 @@ A web-based Weather Dashboard that displays current weather information based on
 - Asynchronous JavaScript
 - DOM Manipulation
 - Error Handling
+- ## Live Demo
+
+[Open Weather Dashboard](https://madhubalang.github.io/Weather-Dashboard/)
+
+## Dashboard Preview
+
+![Weather Dashboard](Dashboard%20%282%29.png)
 
 ## Conclusion
 This project demonstrates practical web development skills and real-time weather API integration.
